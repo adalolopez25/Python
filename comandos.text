@@ -1,0 +1,86 @@
+pip install fastapi uvicorn
+uvicorn nombre_del_archivo:app --reload
+
+
+
+
+
+
+sudo apt update && sudo apt upgrade -y
+
+sudo apt install -y software-properties-common build-essential zlib1g-dev \
+libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libreadline-dev \
+libffi-dev libsqlite3-dev wget libbz2-dev
+
+
+# Método 1: Desde repositorios (Python 3.11)
+sudo apt install -y python3.11 python3.11-venv python3.11-dev python3-pip
+
+# Método 2: Instalar Python 3.12 desde source (recomendado)
+cd /tmp
+wget https://www.python.org/ftp/python/3.12.1/Python-3.12.1.tgz
+tar -xf Python-3.12.1.tgz
+cd Python-3.12.1
+./configure --enable-optimizations
+make -j $(nproc)
+sudo make altinstall
+
+# Verificar instalación
+python3.12 --version
+
+pip:
+
+# Actualizar pip
+python3 -m pip install --upgrade pip
+
+# Instalar herramientas de desarrollo
+pip3 install wheel setuptools
+
+
+
+
+# Entornos virtuales
+pip3 install virtualenv virtualenvwrapper
+
+# Para desarrollo web (si necesitas FastAPI/Flask)
+pip3 install fastapi uvicorn flask django
+
+# Análisis de datos (comunes en pruebas)
+pip3 install pandas numpy matplotlib seaborn
+
+# Ciencia de datos y machine learning
+pip3 install scikit-learn jupyter jupyterlab
+
+# Utilidades generales
+pip3 install requests beautifulsoup4 selenium pytest
+
+# Manipulación de archivos
+pip3 install openpyxl xlrd csvkit
+
+# Bases de datos
+pip3 install sqlalchemy psycopg2-binary pymysql
+
+# Desarrollo y debugging
+pip3 install ipython black flake8 autopep8
+
+# APIs y web scraping
+pip3 install beautifulsoup4 scrapy
+
+
+CONFIGURAR ENTORNOS VIRTUALES
+# Agregar a ~/.bashrc o ~/.zshrc
+echo 'export WORKON_HOME=$HOME/.virtualenvs' >> ~/.bashrc
+echo 'export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3' >> ~/.bashrc
+echo 'source /usr/local/bin/virtualenvwrapper.sh' >> ~/.bashrc
+
+# Recargar configuración
+source ~/.bashrc
+
+# Crear entorno virtual para tu prueba
+mkvirtualenv mi_prueba_python
+workon mi_prueba_python
+
+
+ALL IN ONE ENVIRONMENT VIRTUALENVWRAPPER_PYTHON
+# Comando MEGA para instalar todo
+pip3 install virtualenv virtualenvwrapper fastapi uvicorn flask django pandas numpy matplotlib seaborn scikit-learn jupyter jupyterlab requests beautifulsoup4 selenium pytest openpyxl xlrd csvkit sqlalchemy psycopg2-binary pymysql ipython black flake8 autopep8 beautifulsoup4 scrapy
